@@ -23,6 +23,22 @@
 | Windows | 文件名以 `-setup.exe` 结尾 | `.zip`，解压后运行 PicView.exe |
 | Linux | `.deb` | `.tar.gz`，解压后运行 PicView.sh |
 
+当前登记的最新版本是 0.1.5。
+
+## 更新说明
+
+以下说明对应 0.1.5。
+
+- 基本工具改为图标：裁剪、清除裁剪、向左旋转、向右旋转、水平翻转
+- 可以一键切换黑白。红、绿、蓝可以单独调整，范围大约 −100 到 100
+- 查看画面右下角按住「对比」显示原图，松开回到调整后的画面
+- 再次打开已调整的照片时，右侧滑杆和开关回到上次保存的数值
+
 ## 当前文件
 
-还没有发布文件。
+| 类型 | 架构 | 版本 | 大小 | 下载 |
+| --- | --- | --- | --- | --- |
+| 安装包 | arm64 | 0.1.5 | 54.4 MB | [PicView-0.1.5-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.dmg) |
+| 便携版 | arm64 | 0.1.5 | 55.5 MB | [PicView-0.1.5-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.zip) |
+
+校验值在 [latest.json](packages/latest.json) 的 `sha256` 字段。
