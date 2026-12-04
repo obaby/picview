@@ -23,15 +23,13 @@
 | Windows | 文件名以 `-setup.exe` 结尾 | `.zip`，解压后运行 PicView.exe |
 | Linux | `.deb` | `.tar.gz`，解压后运行 PicView.sh |
 
-当前登记的最新版本是 0.1.8。
+当前登记的最新版本是 0.1.12。
 
 ## 更新说明
 
-以下说明对应 0.1.8。
+以下说明对应 0.1.12。
 
-- WebP、GIF 旋转后仍按原来的格式写回。GIF 动图按每一帧旋转
-- 带透明通道的 GIF 旋转后不再出现横条
-- 退出时记住窗口位置和大小，下次启动按上次的窗口打开。全屏退出时记住的是进入全屏之前的窗口
+- 可以把目录拖到左侧图库目录树来添加。已经在图库里的目录不会重复添加：相同或位于已有目录内时直接选中，拖入上级目录时合并其中已有的目录
 
 ## 当前文件
 
@@ -39,5 +37,7 @@
 | --- | --- | --- | --- | --- |
 | 安装包 | arm64 | 0.1.8 | 54.4 MB | [PicView-0.1.8-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.dmg) |
 | 便携版 | arm64 | 0.1.8 | 55.6 MB | [PicView-0.1.8-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.zip) |
+| 安装包 | x64 | 0.1.12 | 54.5 MB | [PicView-0.1.12-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-windows-x64-setup.exe) |
+| 便携版 | x64 | 0.1.12 | 54.9 MB | [PicView-0.1.12-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-windows-x64.zip) |
 
 校验值在 [latest.json](packages/latest.json) 的 `sha256` 字段。
