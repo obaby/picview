@@ -1,32 +1,32 @@
 {
   "name": "图览",
-  "version": "0.1.5",
-  "edition_number": 15,
+  "version": "0.1.8",
+  "edition_number": 18,
   "repository": "obaby/picview",
-  "tag": "v0.1.5",
-  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.5",
-  "updated": "2026-12-04T05:26:18+00:00",
-  "notes": "- 基本工具改为图标：裁剪、清除裁剪、向左旋转、向右旋转、水平翻转\n- 可以一键切换黑白。红、绿、蓝可以单独调整，范围大约 −100 到 100\n- 查看画面右下角按住「对比」显示原图，松开回到调整后的画面\n- 再次打开已调整的照片时，右侧滑杆和开关回到上次保存的数值",
+  "tag": "v0.1.8",
+  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.8",
+  "updated": "2026-12-04T05:33:12+00:00",
+  "notes": "- WebP、GIF 旋转后仍按原来的格式写回。GIF 动图按每一帧旋转\n- 带透明通道的 GIF 旋转后不再出现横条\n- 退出时记住窗口位置和大小，下次启动按上次的窗口打开。全屏退出时记住的是进入全屏之前的窗口",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "0.1.5",
-      "file": "PicView-0.1.5-macos-arm64.dmg",
-      "size": 56991232,
-      "sha256": "033d0079968ce1f650e33f390cb81636ff47f0eaae62751c86ec3528bfe4903f",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.dmg"
+      "version": "0.1.8",
+      "file": "PicView-0.1.8-macos-arm64.dmg",
+      "size": 57021952,
+      "sha256": "12db6dbcd1dd1bdbeac290c6e88ea0453396694db3295ed793510637ac4161ae",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "0.1.5",
-      "file": "PicView-0.1.5-macos-arm64.zip",
-      "size": 58247905,
-      "sha256": "56730a77e64c6f4c7a82324e59d1aefdefd092d4439683965007163a0d867a71",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.zip"
+      "version": "0.1.8",
+      "file": "PicView-0.1.8-macos-arm64.zip",
+      "size": 58288664,
+      "sha256": "bfdebb1792737570a915d81b869ab502b667a7676df0a5e61388555a8f5d9664",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.zip"
     }
   ]
 }
