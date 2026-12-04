@@ -1,12 +1,12 @@
 {
   "name": "图览",
-  "version": "0.1.8",
-  "edition_number": 18,
+  "version": "0.1.12",
+  "edition_number": 112,
   "repository": "obaby/picview",
-  "tag": "v0.1.8",
-  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.8",
-  "updated": "2026-12-04T05:33:12+00:00",
-  "notes": "- WebP、GIF 旋转后仍按原来的格式写回。GIF 动图按每一帧旋转\n- 带透明通道的 GIF 旋转后不再出现横条\n- 退出时记住窗口位置和大小，下次启动按上次的窗口打开。全屏退出时记住的是进入全屏之前的窗口",
+  "tag": "v0.1.12",
+  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.12",
+  "updated": "2026-12-04T11:14:12+00:00",
+  "notes": "- 可以把目录拖到左侧图库目录树来添加。已经在图库里的目录不会重复添加：相同或位于已有目录内时直接选中，拖入上级目录时合并其中已有的目录",
   "packages": [
     {
       "platform": "macos",
@@ -27,6 +27,26 @@
       "size": 58288664,
       "sha256": "bfdebb1792737570a915d81b869ab502b667a7676df0a5e61388555a8f5d9664",
       "url": "https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.zip"
+    },
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "kind": "installer",
+      "version": "0.1.12",
+      "file": "PicView-0.1.12-windows-x64-setup.exe",
+      "size": 57189819,
+      "sha256": "c36cd00f2c69dcf842b6611d6ac90d67170a9cf341de5c88b527f313e8c77ff8",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-windows-x64-setup.exe"
+    },
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "kind": "portable",
+      "version": "0.1.12",
+      "file": "PicView-0.1.12-windows-x64.zip",
+      "size": 57595562,
+      "sha256": "7217b4333e433f0cfebae2f244b8773fc5cae91297e1d706cec1c6d10e0da80b",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-windows-x64.zip"
     }
   ]
 }
