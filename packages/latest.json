@@ -1,0 +1,32 @@
+{
+  "name": "图览",
+  "version": "0.1.5",
+  "edition_number": 15,
+  "repository": "obaby/picview",
+  "tag": "v0.1.5",
+  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.5",
+  "updated": "2026-12-04T05:26:18+00:00",
+  "notes": "- 基本工具改为图标：裁剪、清除裁剪、向左旋转、向右旋转、水平翻转\n- 可以一键切换黑白。红、绿、蓝可以单独调整，范围大约 −100 到 100\n- 查看画面右下角按住「对比」显示原图，松开回到调整后的画面\n- 再次打开已调整的照片时，右侧滑杆和开关回到上次保存的数值",
+  "packages": [
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "kind": "installer",
+      "version": "0.1.5",
+      "file": "PicView-0.1.5-macos-arm64.dmg",
+      "size": 56991232,
+      "sha256": "033d0079968ce1f650e33f390cb81636ff47f0eaae62751c86ec3528bfe4903f",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.dmg"
+    },
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "kind": "portable",
+      "version": "0.1.5",
+      "file": "PicView-0.1.5-macos-arm64.zip",
+      "size": 58247905,
+      "sha256": "56730a77e64c6f4c7a82324e59d1aefdefd092d4439683965007163a0d867a71",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.zip"
+    }
+  ]
+}
