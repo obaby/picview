@@ -1,0 +1,15 @@
+# 安装包与便携版
+
+这个目录按系统登记下载地址。安装包和便携版在 [Releases](https://github.com/obaby/picview/releases)。这个仓库不保存源代码。
+
+- [macOS](macos/README.md)
+- [Windows](windows/README.md)
+- [Linux](linux/README.md)
+- [latest.json](latest.json)
+
+| 类型 | 架构 | 版本 | 大小 | 下载 |
+| --- | --- | --- | --- | --- |
+| 安装包 | arm64 | 0.1.5 | 54.4 MB | [PicView-0.1.5-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.dmg) |
+| 便携版 | arm64 | 0.1.5 | 55.5 MB | [PicView-0.1.5-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.5/PicView-0.1.5-macos-arm64.zip) |
+
+校验值在 [latest.json](latest.json) 的 `sha256` 字段。
