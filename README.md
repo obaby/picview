@@ -23,13 +23,20 @@
 | Windows | 文件名以 `-setup.exe` 结尾 | `.zip`，解压后运行 PicView.exe |
 | Linux | `.deb` | `.tar.gz`，解压后运行 PicView.sh |
 
-当前登记的最新版本是 0.1.12。
+当前登记的最新版本是 0.1.15。
 
 ## 更新说明
 
-以下说明对应 0.1.12。
+以下说明对应 0.1.15。
 
-- 可以把目录拖到左侧图库目录树来添加。已经在图库里的目录不会重复添加：相同或位于已有目录内时直接选中，拖入上级目录时合并其中已有的目录
+- Linux 上也可以显示 HEVC 编码的 HEIC 照片。系统缺少 libvips/libheif 模块时会用内置解码，缩略图和查看大图都能出现
+- Linux 安装包会带上 libvips / libheif 的 HEIC 模块，换发行版后扫描也不会丢掉 HEIC
+- Linux 安装包补上文件夹对话框模块；Deepin 等桌面上「添加文件夹」可以弹出目录列表
+- 修复windows 实况图片解析显示问题
+- 实况照片不再自动播放，需要点「播放实况」
+- 支持拖放添加文件夹到图库
+- 优化图库显示
+- 修复了一些已知问题
 
 ## 当前文件
 
@@ -37,8 +44,8 @@
 | --- | --- | --- | --- | --- |
 | 安装包 | arm64 | 0.1.8 | 54.4 MB | [PicView-0.1.8-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.dmg) |
 | 便携版 | arm64 | 0.1.8 | 55.6 MB | [PicView-0.1.8-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.zip) |
-| 安装包 | x64 | 0.1.12 | 54.5 MB | [PicView-0.1.12-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-windows-x64-setup.exe) |
-| 便携版 | x64 | 0.1.12 | 54.9 MB | [PicView-0.1.12-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-windows-x64.zip) |
+| 安装包 | x64 | 0.1.15 | 54.7 MB | [PicView-0.1.15-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64-setup.exe) |
+| 便携版 | x64 | 0.1.15 | 55.1 MB | [PicView-0.1.15-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64.zip) |
 | 安装包 | x64 | 0.1.12 | 51.8 MB | [PicView-0.1.12-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-linux-x64.deb) |
 | 便携版 | x64 | 0.1.12 | 65.3 MB | [PicView-0.1.12-linux-x64.tar.gz](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-linux-x64.tar.gz) |
 
