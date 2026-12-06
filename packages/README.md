@@ -13,7 +13,7 @@
 | 便携版 | arm64 | 0.1.8 | 55.6 MB | [PicView-0.1.8-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.8/PicView-0.1.8-macos-arm64.zip) |
 | 安装包 | x64 | 0.1.15 | 54.7 MB | [PicView-0.1.15-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64-setup.exe) |
 | 便携版 | x64 | 0.1.15 | 55.1 MB | [PicView-0.1.15-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64.zip) |
-| 安装包 | x64 | 0.1.12 | 51.8 MB | [PicView-0.1.12-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-linux-x64.deb) |
-| 便携版 | x64 | 0.1.12 | 65.3 MB | [PicView-0.1.12-linux-x64.tar.gz](https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-linux-x64.tar.gz) |
+| 安装包 | x64 | 0.1.15 | 58.3 MB | [PicView-0.1.15-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-linux-x64.deb) |
+| 便携版 | x64 | 0.1.15 | 73.2 MB | [PicView-0.1.15-linux-x64.tar.gz](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-linux-x64.tar.gz) |
 
 校验值在 [latest.json](latest.json) 的 `sha256` 字段。
