@@ -5,7 +5,7 @@
   "repository": "obaby/picview",
   "tag": "v0.1.15",
   "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.15",
-  "updated": "2026-12-06T09:55:52+00:00",
+  "updated": "2026-12-06T09:56:39+00:00",
   "notes": "- Linux 上也可以显示 HEVC 编码的 HEIC 照片。系统缺少 libvips/libheif 模块时会用内置解码，缩略图和查看大图都能出现\n- Linux 安装包会带上 libvips / libheif 的 HEIC 模块，换发行版后扫描也不会丢掉 HEIC\n- Linux 安装包补上文件夹对话框模块；Deepin 等桌面上「添加文件夹」可以弹出目录列表\n- 修复windows 实况图片解析显示问题\n- 实况照片不再自动播放，需要点「播放实况」\n- 支持拖放添加文件夹到图库\n- 优化图库显示\n- 修复了一些已知问题",
   "packages": [
     {
@@ -52,21 +52,21 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "installer",
-      "version": "0.1.12",
-      "file": "PicView-0.1.12-linux-x64.deb",
-      "size": 54357468,
-      "sha256": "aebed7b6c8cf21e39ee22c6c49420f952fd04a0744e123df8678b4b33eef3799",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-linux-x64.deb"
+      "version": "0.1.15",
+      "file": "PicView-0.1.15-linux-x64.deb",
+      "size": 61161606,
+      "sha256": "21ea4a7a4edf6aa4b35baf86cf38010bcbe7c8d6afb62b41bab61418944557f5",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-linux-x64.deb"
     },
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "portable",
-      "version": "0.1.12",
-      "file": "PicView-0.1.12-linux-x64.tar.gz",
-      "size": 68485151,
-      "sha256": "9584677ace271c99483111f730a066614a195dade206a2e6fa58fba625116410",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.12/PicView-0.1.12-linux-x64.tar.gz"
+      "version": "0.1.15",
+      "file": "PicView-0.1.15-linux-x64.tar.gz",
+      "size": 76718174,
+      "sha256": "86650753055c874308572d49c0ae2cc248acaf29e445622a61f12497c08d587a",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-linux-x64.tar.gz"
     }
   ]
 }
