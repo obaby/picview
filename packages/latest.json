@@ -5,7 +5,7 @@
   "repository": "obaby/picview",
   "tag": "v0.1.18",
   "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.18",
-  "updated": "2026-12-08T05:19:35+00:00",
+  "updated": "2026-12-08T05:27:34+00:00",
   "notes": "- 设置里可自定义图库数据库与缩略图存放目录，减轻系统盘占用；切换时可迁移现有数据，原位置文件仍保留\n- 设置页固定右上角关闭与底部「完成」，内容再长也能直接关掉窗口\n- 图库中可按住 Ctrl 滚动滚轮调整缩略图大小；查看页在底部列表上滚动滚轮切换上一张/下一张，图片区域滚轮仍用于缩放；可在设置里开关这些鼠标快捷操作\n- 图库扫描分批落库后会增量追加到右侧缩略图，保持当前浏览位置，不用等整个目录扫完，也不会整库重置跳动\n- 图库右侧搜索改为地理位置与相机 EXIF；文件名和日期仍用左侧搜索框\n- 支持开机自启动与系统托盘：Windows / macOS / Linux 使用各自启动方式；可关闭或最小化到托盘，自启动后可自动藏到托盘\n- 查看页底部列表滚轮改为每次只切一张，并加短冷却，避免连跳和顿挫",
   "packages": [
     {
@@ -32,21 +32,21 @@
       "platform": "windows",
       "arch": "x64",
       "kind": "installer",
-      "version": "0.1.15",
-      "file": "PicView-0.1.15-windows-x64-setup.exe",
-      "size": 57388922,
-      "sha256": "cc1b8ebd5c25d761f02041634839867395373ca094ee476349fc637856a28f39",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64-setup.exe"
+      "version": "0.1.18",
+      "file": "PicView-0.1.18-windows-x64-setup.exe",
+      "size": 57620199,
+      "sha256": "61afe1d07268db56e376540a6810609071e6706cfb530e37492528b4f7e0f876",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64-setup.exe"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "portable",
-      "version": "0.1.15",
-      "file": "PicView-0.1.15-windows-x64.zip",
-      "size": 57794391,
-      "sha256": "28b00dc15222e7d21bb547bd2b554d771a337c70c3066eb3444cf42ad36236f0",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64.zip"
+      "version": "0.1.18",
+      "file": "PicView-0.1.18-windows-x64.zip",
+      "size": 58025399,
+      "sha256": "f6c1abe8066aaf6bc927495807e0770390acc4d7321048d83d4b096a2782cd46",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64.zip"
     },
     {
       "platform": "linux",
