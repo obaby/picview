@@ -4,7 +4,7 @@
 
 | 类型 | 架构 | 版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 安装包 | x64 | 0.1.15 | 54.7 MB | [PicView-0.1.15-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64-setup.exe) |
-| 便携版 | x64 | 0.1.15 | 55.1 MB | [PicView-0.1.15-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64.zip) |
+| 安装包 | x64 | 0.1.18 | 55.0 MB | [PicView-0.1.18-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64-setup.exe) |
+| 便携版 | x64 | 0.1.18 | 55.3 MB | [PicView-0.1.18-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64.zip) |
 
 校验值在 [latest.json](../latest.json) 的 `sha256` 字段。
