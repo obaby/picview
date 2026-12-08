@@ -23,27 +23,26 @@
 | Windows | 文件名以 `-setup.exe` 结尾 | `.zip`，解压后运行 PicView.exe |
 | Linux | `.deb` | `.tar.gz`，解压后运行 PicView.sh |
 
-当前登记的最新版本是 0.1.15。
+当前登记的最新版本是 0.1.18。
 
 ## 更新说明
 
-以下说明对应 0.1.15。
+以下说明对应 0.1.18。
 
-- Linux 上也可以显示 HEVC 编码的 HEIC 照片。系统缺少 libvips/libheif 模块时会用内置解码，缩略图和查看大图都能出现
-- Linux 安装包会带上 libvips / libheif 的 HEIC 模块，换发行版后扫描也不会丢掉 HEIC
-- Linux 安装包补上文件夹对话框模块；Deepin 等桌面上「添加文件夹」可以弹出目录列表
-- 修复windows 实况图片解析显示问题
-- 实况照片不再自动播放，需要点「播放实况」
-- 支持拖放添加文件夹到图库
-- 优化图库显示
-- 修复了一些已知问题
+- 设置里可自定义图库数据库与缩略图存放目录，减轻系统盘占用；切换时可迁移现有数据，原位置文件仍保留
+- 设置页固定右上角关闭与底部「完成」，内容再长也能直接关掉窗口
+- 图库中可按住 Ctrl 滚动滚轮调整缩略图大小；查看页在底部列表上滚动滚轮切换上一张/下一张，图片区域滚轮仍用于缩放；可在设置里开关这些鼠标快捷操作
+- 图库扫描分批落库后会增量追加到右侧缩略图，保持当前浏览位置，不用等整个目录扫完，也不会整库重置跳动
+- 图库右侧搜索改为地理位置与相机 EXIF；文件名和日期仍用左侧搜索框
+- 支持开机自启动与系统托盘：Windows / macOS / Linux 使用各自启动方式；可关闭或最小化到托盘，自启动后可自动藏到托盘
+- 查看页底部列表滚轮改为每次只切一张，并加短冷却，避免连跳和顿挫
 
 ## 当前文件
 
 | 类型 | 架构 | 版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 安装包 | arm64 | 0.1.15 | 54.7 MB | [PicView-0.1.15-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-macos-arm64.dmg) |
-| 便携版 | arm64 | 0.1.15 | 55.9 MB | [PicView-0.1.15-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-macos-arm64.zip) |
+| 安装包 | arm64 | 0.1.18 | 54.7 MB | [PicView-0.1.18-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.dmg) |
+| 便携版 | arm64 | 0.1.18 | 55.9 MB | [PicView-0.1.18-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.zip) |
 | 安装包 | x64 | 0.1.15 | 54.7 MB | [PicView-0.1.15-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64-setup.exe) |
 | 便携版 | x64 | 0.1.15 | 55.1 MB | [PicView-0.1.15-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-windows-x64.zip) |
 | 安装包 | x64 | 0.1.15 | 58.3 MB | [PicView-0.1.15-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-linux-x64.deb) |
