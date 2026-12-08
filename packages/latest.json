@@ -1,32 +1,32 @@
 {
   "name": "图览",
-  "version": "0.1.15",
-  "edition_number": 115,
+  "version": "0.1.18",
+  "edition_number": 118,
   "repository": "obaby/picview",
-  "tag": "v0.1.15",
-  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.15",
-  "updated": "2026-12-06T10:06:21+00:00",
-  "notes": "- Linux 上也可以显示 HEVC 编码的 HEIC 照片。系统缺少 libvips/libheif 模块时会用内置解码，缩略图和查看大图都能出现\n- Linux 安装包会带上 libvips / libheif 的 HEIC 模块，换发行版后扫描也不会丢掉 HEIC\n- Linux 安装包补上文件夹对话框模块；Deepin 等桌面上「添加文件夹」可以弹出目录列表\n- 修复windows 实况图片解析显示问题\n- 实况照片不再自动播放，需要点「播放实况」\n- 支持拖放添加文件夹到图库\n- 优化图库显示\n- 修复了一些已知问题",
+  "tag": "v0.1.18",
+  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.18",
+  "updated": "2026-12-08T05:19:35+00:00",
+  "notes": "- 设置里可自定义图库数据库与缩略图存放目录，减轻系统盘占用；切换时可迁移现有数据，原位置文件仍保留\n- 设置页固定右上角关闭与底部「完成」，内容再长也能直接关掉窗口\n- 图库中可按住 Ctrl 滚动滚轮调整缩略图大小；查看页在底部列表上滚动滚轮切换上一张/下一张，图片区域滚轮仍用于缩放；可在设置里开关这些鼠标快捷操作\n- 图库扫描分批落库后会增量追加到右侧缩略图，保持当前浏览位置，不用等整个目录扫完，也不会整库重置跳动\n- 图库右侧搜索改为地理位置与相机 EXIF；文件名和日期仍用左侧搜索框\n- 支持开机自启动与系统托盘：Windows / macOS / Linux 使用各自启动方式；可关闭或最小化到托盘，自启动后可自动藏到托盘\n- 查看页底部列表滚轮改为每次只切一张，并加短冷却，避免连跳和顿挫",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "0.1.15",
-      "file": "PicView-0.1.15-macos-arm64.dmg",
-      "size": 57317888,
-      "sha256": "f0a03d5c269eaf22a3df2c5d86813e45ad1c3f375604daed29c76a33951b13e0",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-macos-arm64.dmg"
+      "version": "0.1.18",
+      "file": "PicView-0.1.18-macos-arm64.dmg",
+      "size": 57381888,
+      "sha256": "b854914c8cf386fc8e8177b1380ee970a91edbac0399bafba31fcd9e197c082c",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "0.1.15",
-      "file": "PicView-0.1.15-macos-arm64.zip",
-      "size": 58588741,
-      "sha256": "a4de2da7d57ae339ba1ec2391e77f2f90ae53fc50699a0778427edef86a2f42a",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.15/PicView-0.1.15-macos-arm64.zip"
+      "version": "0.1.18",
+      "file": "PicView-0.1.18-macos-arm64.zip",
+      "size": 58643096,
+      "sha256": "f08a6971502c1f81ba15e9bc2fa6bf2494a7940446b3b107e1a5d30d0a6b86d4",
+      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.zip"
     },
     {
       "platform": "windows",
