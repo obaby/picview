@@ -1,0 +1,66 @@
+{
+  "name": "onnxruntime",
+  "display_name": "ONNX Runtime",
+  "version": "1.17.3",
+  "tag": "ai-deps-v1.17.3",
+  "source": "https://github.com/microsoft/onnxruntime/releases/tag/v1.17.3",
+  "license": "MIT",
+  "proxy_hint": "https://ghfast.top/",
+  "total_size": 148956522,
+  "targets": [
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "file": "onnxruntime-1.17.3-macos-arm64.tgz",
+      "size": 7256903,
+      "sha256": "236c49c9065213b0ec9dec874e3619da3d01cbc8b984bb24291247293454d0f4",
+      "url": "https://github.com/obaby/picview/releases/download/ai-deps-v1.17.3/onnxruntime-1.17.3-macos-arm64.tgz",
+      "official_url": "https://github.com/microsoft/onnxruntime/releases/download/v1.17.3/onnxruntime-osx-arm64-1.17.3.tgz"
+    },
+    {
+      "platform": "macos",
+      "arch": "x64",
+      "file": "onnxruntime-1.17.3-macos-x64.tgz",
+      "size": 8269089,
+      "sha256": "6292ad3d2e095b54b012a9fce7361f39fbac0b75fb6e9b1d9c320874515182e8",
+      "url": "https://github.com/obaby/picview/releases/download/ai-deps-v1.17.3/onnxruntime-1.17.3-macos-x64.tgz",
+      "official_url": "https://github.com/microsoft/onnxruntime/releases/download/v1.17.3/onnxruntime-osx-x86_64-1.17.3.tgz"
+    },
+    {
+      "platform": "windows",
+      "arch": "arm64",
+      "file": "onnxruntime-1.17.3-windows-arm64.zip",
+      "size": 60680407,
+      "sha256": "7ac173ee093ac8088120cd6cc6850ed2e96f3d0288d24e6ce64ed9bc60d5d2e7",
+      "url": "https://github.com/obaby/picview/releases/download/ai-deps-v1.17.3/onnxruntime-1.17.3-windows-arm64.zip",
+      "official_url": "https://github.com/microsoft/onnxruntime/releases/download/v1.17.3/onnxruntime-win-arm64-1.17.3.zip"
+    },
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "file": "onnxruntime-1.17.3-windows-x64.zip",
+      "size": 62029994,
+      "sha256": "356a33d024f2709786bebd5d4ca06cd5392875da95daa0455aae72edc8993256",
+      "url": "https://github.com/obaby/picview/releases/download/ai-deps-v1.17.3/onnxruntime-1.17.3-windows-x64.zip",
+      "official_url": "https://github.com/microsoft/onnxruntime/releases/download/v1.17.3/onnxruntime-win-x64-1.17.3.zip"
+    },
+    {
+      "platform": "linux",
+      "arch": "arm64",
+      "file": "onnxruntime-1.17.3-linux-arm64.tgz",
+      "size": 4923627,
+      "sha256": "9f801577bd99676d1d821022e52b1f4554f56339ae3606c7b5ff3155f443c921",
+      "url": "https://github.com/obaby/picview/releases/download/ai-deps-v1.17.3/onnxruntime-1.17.3-linux-arm64.tgz",
+      "official_url": "https://github.com/microsoft/onnxruntime/releases/download/v1.17.3/onnxruntime-linux-aarch64-1.17.3.tgz"
+    },
+    {
+      "platform": "linux",
+      "arch": "x64",
+      "file": "onnxruntime-1.17.3-linux-x64.tgz",
+      "size": 5796502,
+      "sha256": "f2f11f9da1e3e19b22a8b378b9af57a58433f40e3db6a803e75c0ec0eba97a20",
+      "url": "https://github.com/obaby/picview/releases/download/ai-deps-v1.17.3/onnxruntime-1.17.3-linux-x64.tgz",
+      "official_url": "https://github.com/microsoft/onnxruntime/releases/download/v1.17.3/onnxruntime-linux-x64-1.17.3.tgz"
+    }
+  ]
+}
