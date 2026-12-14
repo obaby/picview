@@ -6,10 +6,16 @@
 
 支持 Windows、macOS 和 Linux。界面可以跟随系统语言，也可以选简体中文或 English。
 
-- 官网：<https://picview.zhongxiaojie.cn>
-- 使用说明：<https://picview.zhongxiaojie.cn/guide.html>
-- 常见问题：<https://picview.zhongxiaojie.cn/faq.html>
+- 官网：<https://photoview.cn>
+- 使用说明：<https://photoview.cn/guide.html>
+- 常见问题：<https://photoview.cn/faq.html>
 - 作者：obaby · <https://zhongxiaojie.cn>
+
+## 相关工具：PicPress 轻压
+
+需要批量压缩或转换图片时，可以用同作者的 [PicPress 轻压](https://picpress.cn)。它是跨平台桌面压缩工具，支持 JPG、PNG、WebP、AVIF，也能按目标体积压缩和调整尺寸；图片只在本机处理，不上传。
+
+- 官网：<https://picpress.cn>
 
 ## 这个仓库里有什么
 
@@ -23,19 +29,27 @@
 | Windows | 文件名以 `-setup.exe` 结尾 | `.zip`，解压后运行 PicView.exe |
 | Linux | `.deb` | `.tar.gz`，解压后运行 PicView.sh |
 
-当前登记的最新版本是 0.1.18。
+当前登记的最新版本是 0.3.1。
 
 ## 更新说明
 
-以下说明对应 0.1.18。
+以下说明对应 0.3.1。
 
-- 设置里可自定义图库数据库与缩略图存放目录，减轻系统盘占用；切换时可迁移现有数据，原位置文件仍保留
-- 设置页固定右上角关闭与底部「完成」，内容再长也能直接关掉窗口
-- 图库中可按住 Ctrl 滚动滚轮调整缩略图大小；查看页在底部列表上滚动滚轮切换上一张/下一张，图片区域滚轮仍用于缩放；可在设置里开关这些鼠标快捷操作
-- 图库扫描分批落库后会增量追加到右侧缩略图，保持当前浏览位置，不用等整个目录扫完，也不会整库重置跳动
-- 图库右侧搜索改为地理位置与相机 EXIF；文件名和日期仍用左侧搜索框
-- 支持开机自启动与系统托盘：Windows / macOS / Linux 使用各自启动方式；可关闭或最小化到托盘，自启动后可自动藏到托盘
-- 查看页底部列表滚轮改为每次只切一张，并加短冷却，避免连跳和顿挫
+- **智能识别（新增）**：在本机识别人脸并自动聚成人物，可以命名、合并、分组，认错的人也能忽略
+- **物品、服装、场景（新增）**：各自独立开关，识别结果变成标签，图库里可以按标签浏览照片
+- **模型**：首次使用时在应用内下载，也可以离线手动安装；识别结果只留在本机，照片不上传
+- **私密文件夹（新增）**：在目录或缩略图上右键「设为私密文件夹」，加密码后即可把整组照片藏起来
+- 锁定后这些照片从目录树、搜索、人物和标签里一起消失，托盘和导出也不显示；解锁后缩略图、评分和识别结果都还在
+- 私密只做软件内的显示隔离，不移动也不加密文件；密码由你保管，忘记后用安装包自带的「清空私密文件夹」工具重置（需二次确认，只清密码与私密标记，不删照片）
+- 底部状态栏分段显示扫描、人物、物品、场景的进度，识别进度固定在右侧，不再互相覆盖
+- 缩略图右键可旋转 90°、在文件管理器中定位、重置人物头像；目录右键可刷新缩略图、定位目录、移出图库
+- 点搜索框即回到「全部照片」，不会停在人物或标签视图
+- 识别在后台进行，扫描期间关窗口、退出都更跟手
+- 修复 HEIC（含改名成 .jpg）、webp、tiff 照片识别失败
+- 修复 WebP、TIFF、AVIF 照片在缩略图条和图库里只剩灰块：Qt 没带对应解码插件时改用 libvips 生成缩略图
+- 修复关到托盘时点关闭没反应、退出后进程残留
+- 外接盘暂时离线时不再丢掉已有人脸和标签，插回后点「补扫缺失」即可重试
+- 模型没装好时开关保持关闭，不会再出现「已启用但没有模型」的状态
 
 ## 当前文件
 
@@ -43,8 +57,8 @@
 | --- | --- | --- | --- | --- |
 | 安装包 | arm64 | 0.1.18 | 54.7 MB | [PicView-0.1.18-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.dmg) |
 | 便携版 | arm64 | 0.1.18 | 55.9 MB | [PicView-0.1.18-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.zip) |
-| 安装包 | x64 | 0.1.18 | 55.0 MB | [PicView-0.1.18-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64-setup.exe) |
-| 便携版 | x64 | 0.1.18 | 55.3 MB | [PicView-0.1.18-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64.zip) |
+| 安装包 | x64 | 0.3.1 | 74.9 MB | [PicView-0.3.1-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64-setup.exe) |
+| 便携版 | x64 | 0.3.1 | 73.0 MB | [PicView-0.3.1-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64.zip) |
 | 安装包 | x64 | 0.1.18 | 58.4 MB | [PicView-0.1.18-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-linux-x64.deb) |
 | 便携版 | x64 | 0.1.18 | 73.3 MB | [PicView-0.1.18-linux-x64.tar.gz](https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-linux-x64.tar.gz) |
 
