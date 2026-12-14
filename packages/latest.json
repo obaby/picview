@@ -1,12 +1,12 @@
 {
   "name": "图览",
-  "version": "0.1.18",
-  "edition_number": 118,
+  "version": "0.3.1",
+  "edition_number": 301,
   "repository": "obaby/picview",
-  "tag": "v0.1.18",
-  "release_url": "https://github.com/obaby/picview/releases/tag/v0.1.18",
-  "updated": "2026-12-08T07:15:18+00:00",
-  "notes": "- 设置里可自定义图库数据库与缩略图存放目录，减轻系统盘占用；切换时可迁移现有数据，原位置文件仍保留\n- 设置页固定右上角关闭与底部「完成」，内容再长也能直接关掉窗口\n- 图库中可按住 Ctrl 滚动滚轮调整缩略图大小；查看页在底部列表上滚动滚轮切换上一张/下一张，图片区域滚轮仍用于缩放；可在设置里开关这些鼠标快捷操作\n- 图库扫描分批落库后会增量追加到右侧缩略图，保持当前浏览位置，不用等整个目录扫完，也不会整库重置跳动\n- 图库右侧搜索改为地理位置与相机 EXIF；文件名和日期仍用左侧搜索框\n- 支持开机自启动与系统托盘：Windows / macOS / Linux 使用各自启动方式；可关闭或最小化到托盘，自启动后可自动藏到托盘\n- 查看页底部列表滚轮改为每次只切一张，并加短冷却，避免连跳和顿挫",
+  "tag": "v0.3.1",
+  "release_url": "https://github.com/obaby/picview/releases/tag/v0.3.1",
+  "updated": "2026-12-14T14:05:54+00:00",
+  "notes": "- **智能识别（新增）**：在本机识别人脸并自动聚成人物，可以命名、合并、分组，认错的人也能忽略\n- **物品、服装、场景（新增）**：各自独立开关，识别结果变成标签，图库里可以按标签浏览照片\n- **模型**：首次使用时在应用内下载，也可以离线手动安装；识别结果只留在本机，照片不上传\n- **私密文件夹（新增）**：在目录或缩略图上右键「设为私密文件夹」，加密码后即可把整组照片藏起来\n- 锁定后这些照片从目录树、搜索、人物和标签里一起消失，托盘和导出也不显示；解锁后缩略图、评分和识别结果都还在\n- 私密只做软件内的显示隔离，不移动也不加密文件；密码由你保管，忘记后用安装包自带的「清空私密文件夹」工具重置（需二次确认，只清密码与私密标记，不删照片）\n- 底部状态栏分段显示扫描、人物、物品、场景的进度，识别进度固定在右侧，不再互相覆盖\n- 缩略图右键可旋转 90°、在文件管理器中定位、重置人物头像；目录右键可刷新缩略图、定位目录、移出图库\n- 点搜索框即回到「全部照片」，不会停在人物或标签视图\n- 识别在后台进行，扫描期间关窗口、退出都更跟手\n- 修复 HEIC（含改名成 .jpg）、webp、tiff 照片识别失败\n- 修复 WebP、TIFF、AVIF 照片在缩略图条和图库里只剩灰块：Qt 没带对应解码插件时改用 libvips 生成缩略图\n- 修复关到托盘时点关闭没反应、退出后进程残留\n- 外接盘暂时离线时不再丢掉已有人脸和标签，插回后点「补扫缺失」即可重试\n- 模型没装好时开关保持关闭，不会再出现「已启用但没有模型」的状态",
   "packages": [
     {
       "platform": "macos",
@@ -32,21 +32,21 @@
       "platform": "windows",
       "arch": "x64",
       "kind": "installer",
-      "version": "0.1.18",
-      "file": "PicView-0.1.18-windows-x64-setup.exe",
-      "size": 57631675,
-      "sha256": "0737b18a99d09908506d6cb05718e2636fd9be574fb37755a89b36e057907843",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64-setup.exe"
+      "version": "0.3.1",
+      "file": "PicView-0.3.1-windows-x64-setup.exe",
+      "size": 78571680,
+      "sha256": "e28f918979aefcd71628608c009297fc39f5553a26d405be91f7a9d43bff8149",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64-setup.exe"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "portable",
-      "version": "0.1.18",
-      "file": "PicView-0.1.18-windows-x64.zip",
-      "size": 58037706,
-      "sha256": "7130ed057d4c095909f6fc9c4012ccba7f5a844a6e0f8aaa5b9b1208d1ff7a6e",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-windows-x64.zip"
+      "version": "0.3.1",
+      "file": "PicView-0.3.1-windows-x64.zip",
+      "size": 76502436,
+      "sha256": "d8750d75c3274ba2f2d7a66e4ed4469c9ca1920fd5ea5824593f430d2bfd4864",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64.zip"
     },
     {
       "platform": "linux",
