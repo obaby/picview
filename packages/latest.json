@@ -1,12 +1,12 @@
 {
-  "name": "PicPress 轻压",
-  "version": "2.0.1",
-  "edition_number": 201,
+  "name": "图览",
+  "version": "0.3.1",
+  "edition_number": 301,
   "repository": "obaby/picview",
-  "tag": "v2.0.1",
-  "release_url": "https://github.com/obaby/picview/releases/tag/v2.0.1",
-  "updated": "2026-12-14T14:33:29+00:00",
-  "notes": "- 添加多语言支持\n- 修复了一些已知问题",
+  "tag": "v0.3.1",
+  "release_url": "https://github.com/obaby/picview/releases/tag/v0.3.1",
+  "updated": "2026-12-14T14:09:40+00:00",
+  "notes": "- **智能识别（新增）**：在本机识别人脸并自动聚成人物，可以命名、合并、分组，认错的人也能忽略\n- **物品、服装、场景（新增）**：各自独立开关，识别结果变成标签，图库里可以按标签浏览照片\n- **模型**：首次使用时在应用内下载，也可以离线手动安装；识别结果只留在本机，照片不上传\n- **私密文件夹（新增）**：在目录或缩略图上右键「设为私密文件夹」，加密码后即可把整组照片藏起来\n- 锁定后这些照片从目录树、搜索、人物和标签里一起消失，托盘和导出也不显示；解锁后缩略图、评分和识别结果都还在\n- 私密只做软件内的显示隔离，不移动也不加密文件；密码由你保管，忘记后用安装包自带的「清空私密文件夹」工具重置（需二次确认，只清密码与私密标记，不删照片）\n- 底部状态栏分段显示扫描、人物、物品、场景的进度，识别进度固定在右侧，不再互相覆盖\n- 缩略图右键可旋转 90°、在文件管理器中定位、重置人物头像；目录右键可刷新缩略图、定位目录、移出图库\n- 点搜索框即回到「全部照片」，不会停在人物或标签视图\n- 识别在后台进行，扫描期间关窗口、退出都更跟手\n- 修复 HEIC（含改名成 .jpg）、webp、tiff 照片识别失败\n- 修复 WebP、TIFF、AVIF 照片在缩略图条和图库里只剩灰块：Qt 没带对应解码插件时改用 libvips 生成缩略图\n- 修复关到托盘时点关闭没反应、退出后进程残留\n- 外接盘暂时离线时不再丢掉已有人脸和标签，插回后点「补扫缺失」即可重试\n- 模型没装好时开关保持关闭，不会再出现「已启用但没有模型」的状态",
   "packages": [
     {
       "platform": "macos",
@@ -52,21 +52,21 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "installer",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_amd64.deb",
-      "size": 11509956,
-      "sha256": "b8c13a6f352bf16a2e5c03773f61cc59a2b522f2cf1a3a6f28933463f338aa65",
-      "url": "https://github.com/obaby/picview/releases/download/v2.0.1/PicPress_2.0.1_amd64.deb"
+      "version": "0.3.1",
+      "file": "PicView-0.3.1-linux-x64.deb",
+      "size": 82735760,
+      "sha256": "9df93fa9dc3eb77308a7d2f5b42f5a8736a40ba1d451a41ab68745569279445c",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-linux-x64.deb"
     },
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "portable",
-      "version": "2.0.1",
-      "file": "PicPress_2.0.1_amd64.AppImage",
-      "size": 91298296,
-      "sha256": "c628d74b6dbd1bb40f6798d7d4accdaa8712c8f359e24128d58fe31d4deded5d",
-      "url": "https://github.com/obaby/picview/releases/download/v2.0.1/PicPress_2.0.1_amd64.AppImage"
+      "version": "0.3.1",
+      "file": "PicView-0.3.1-linux-x64.tar.gz",
+      "size": 100440937,
+      "sha256": "f0732d9c31e77b5d05a9b5fb70146d78fbd0cd4fbe37f9b136a18dc50009d5c7",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-linux-x64.tar.gz"
     }
   ]
 }
