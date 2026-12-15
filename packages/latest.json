@@ -5,28 +5,28 @@
   "repository": "obaby/picview",
   "tag": "v0.3.1",
   "release_url": "https://github.com/obaby/picview/releases/tag/v0.3.1",
-  "updated": "2026-12-14T14:09:40+00:00",
+  "updated": "2026-12-15T00:36:05+00:00",
   "notes": "- **智能识别（新增）**：在本机识别人脸并自动聚成人物，可以命名、合并、分组，认错的人也能忽略\n- **物品、服装、场景（新增）**：各自独立开关，识别结果变成标签，图库里可以按标签浏览照片\n- **模型**：首次使用时在应用内下载，也可以离线手动安装；识别结果只留在本机，照片不上传\n- **私密文件夹（新增）**：在目录或缩略图上右键「设为私密文件夹」，加密码后即可把整组照片藏起来\n- 锁定后这些照片从目录树、搜索、人物和标签里一起消失，托盘和导出也不显示；解锁后缩略图、评分和识别结果都还在\n- 私密只做软件内的显示隔离，不移动也不加密文件；密码由你保管，忘记后用安装包自带的「清空私密文件夹」工具重置（需二次确认，只清密码与私密标记，不删照片）\n- 底部状态栏分段显示扫描、人物、物品、场景的进度，识别进度固定在右侧，不再互相覆盖\n- 缩略图右键可旋转 90°、在文件管理器中定位、重置人物头像；目录右键可刷新缩略图、定位目录、移出图库\n- 点搜索框即回到「全部照片」，不会停在人物或标签视图\n- 识别在后台进行，扫描期间关窗口、退出都更跟手\n- 修复 HEIC（含改名成 .jpg）、webp、tiff 照片识别失败\n- 修复 WebP、TIFF、AVIF 照片在缩略图条和图库里只剩灰块：Qt 没带对应解码插件时改用 libvips 生成缩略图\n- 修复关到托盘时点关闭没反应、退出后进程残留\n- 外接盘暂时离线时不再丢掉已有人脸和标签，插回后点「补扫缺失」即可重试\n- 模型没装好时开关保持关闭，不会再出现「已启用但没有模型」的状态",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "0.1.18",
-      "file": "PicView-0.1.18-macos-arm64.dmg",
-      "size": 57408512,
-      "sha256": "978c34a0af1f4d6679aa30a505334e4dba369d2459d8c36b39767b12094d1e5a",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.dmg"
+      "version": "0.3.1",
+      "file": "PicView-0.3.1-macos-arm64.dmg",
+      "size": 87111680,
+      "sha256": "eafc3c88cbc8be8bd4daeb58f670269bb473f284dfc284ce776b728492bb8e0e",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "0.1.18",
-      "file": "PicView-0.1.18-macos-arm64.zip",
-      "size": 58655508,
-      "sha256": "b7747e63b972f02ac5b49159615b6c299f2cc29c3b3770799917cc9960600c51",
-      "url": "https://github.com/obaby/picview/releases/download/v0.1.18/PicView-0.1.18-macos-arm64.zip"
+      "version": "0.3.1",
+      "file": "PicView-0.3.1-macos-arm64.zip",
+      "size": 88236985,
+      "sha256": "43e7e63787174462c6c4cab6ff7b11795872607d0aede539b76bb78f5b277549",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.zip"
     },
     {
       "platform": "windows",
