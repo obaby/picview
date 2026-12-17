@@ -5,28 +5,28 @@
   "repository": "obaby/picview",
   "tag": "v0.3.2",
   "release_url": "https://github.com/obaby/picview/releases/tag/v0.3.2",
-  "updated": "2026-12-17T01:13:01+00:00",
+  "updated": "2026-12-17T01:17:13+00:00",
   "notes": "- 修复 macOS 简体中文系统下应用名称显示为 PicView 的问题：对齐 PicPress 的实现，提供 en.lproj、zh-Hans.lproj（UTF-16 BE）并在 Info.plist 中加入 CFBundleDisplayName、LSHasLocalizedDisplayName 和 CFBundleLocalizations，访达、聚焦、程序坞和菜单栏恢复显示「图览」\n- Windows 安装包改为中英双语，按系统语言生成开始菜单/桌面快捷方式及「应用和功能」里的名称：中文系统显示「图览」，英文系统显示「PicView」；卸载时会清理两种语言名称的快捷方式\n- Linux 桌面菜单补充 Name[zh] 等中文回退项，任意中文环境（不限于 zh_CN）都显示「图览」；联动的开机启动项同步补齐\n- 修复切换界面语言后系统托盘提示文字未同步更新的问题\n- 设置里新增「自动解析地理位置」开关，默认开启；关闭后打开或切换照片不再自动向天地图查询地名\n- 关闭自动解析后，图片查看页的位置区域仍可点「解析位置 / 重新解析」手动解析当前照片\n- 设置里新增「清空地理位置」，可一键删除所有已解析的地名并同步刷新图库与查看页，照片里的 GPS 坐标会保留，后续可重新解析\n- 批量解析、单张手动解析与清空操作的状态会显示在底部状态栏，便于确认结果\n- 图片查看页在「按住查看原图」按钮左侧新增「在文件管理器中定位文件」按钮，点击后在资源管理器 / 访达中选中当前照片\n- 打印窗口新增「打印区域」选择：默认打印当前图片，也可以打印图片查看窗口内当前显示的局部（放大、平移后按窗口可见范围裁剪）\n- 打印窗口新增「打印参数」选择：支持使用调整后的参数打印、打印原始图片，以及同时打印两种效果的对比打印\n- 对比打印时右侧预览变为两页，可在预览底部翻页切换调整后图片与原始图片\n- 修复下拉框悬停选项时上下边距跳动的问题",
   "packages": [
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "installer",
-      "version": "0.3.1",
-      "file": "PicView-0.3.1-macos-arm64.dmg",
-      "size": 87111680,
-      "sha256": "eafc3c88cbc8be8bd4daeb58f670269bb473f284dfc284ce776b728492bb8e0e",
-      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.dmg"
+      "version": "0.3.2",
+      "file": "PicView-0.3.2-macos-arm64.dmg",
+      "size": 87130624,
+      "sha256": "95050cadbbec1d8daf0811b14befd9463438b4fa337600cc5b5e75b3c9457c4d",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-macos-arm64.dmg"
     },
     {
       "platform": "macos",
       "arch": "arm64",
       "kind": "portable",
-      "version": "0.3.1",
-      "file": "PicView-0.3.1-macos-arm64.zip",
-      "size": 88236985,
-      "sha256": "43e7e63787174462c6c4cab6ff7b11795872607d0aede539b76bb78f5b277549",
-      "url": "https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.zip"
+      "version": "0.3.2",
+      "file": "PicView-0.3.2-macos-arm64.zip",
+      "size": 88248698,
+      "sha256": "1a0e8126241ba759e71693c7f2708d97282d34de7ac40a08b2515b3e324595da",
+      "url": "https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-macos-arm64.zip"
     },
     {
       "platform": "windows",
