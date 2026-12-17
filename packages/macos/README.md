@@ -4,7 +4,7 @@
 
 | 类型 | 架构 | 版本 | 大小 | 下载 |
 | --- | --- | --- | --- | --- |
-| 安装包 | arm64 | 0.3.1 | 83.1 MB | [PicView-0.3.1-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.dmg) |
-| 便携版 | arm64 | 0.3.1 | 84.1 MB | [PicView-0.3.1-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.zip) |
+| 安装包 | arm64 | 0.3.2 | 83.1 MB | [PicView-0.3.2-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-macos-arm64.dmg) |
+| 便携版 | arm64 | 0.3.2 | 84.2 MB | [PicView-0.3.2-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-macos-arm64.zip) |
 
 校验值在 [latest.json](../latest.json) 的 `sha256` 字段。
