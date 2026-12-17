@@ -29,27 +29,25 @@
 | Windows | 文件名以 `-setup.exe` 结尾 | `.zip`，解压后运行 PicView.exe |
 | Linux | `.deb` | `.tar.gz`，解压后运行 PicView.sh |
 
-当前登记的最新版本是 0.3.1。
+当前登记的最新版本是 0.3.2。
 
 ## 更新说明
 
-以下说明对应 0.3.1。
+以下说明对应 0.3.2。
 
-- **智能识别（新增）**：在本机识别人脸并自动聚成人物，可以命名、合并、分组，认错的人也能忽略
-- **物品、服装、场景（新增）**：各自独立开关，识别结果变成标签，图库里可以按标签浏览照片
-- **模型**：首次使用时在应用内下载，也可以离线手动安装；识别结果只留在本机，照片不上传
-- **私密文件夹（新增）**：在目录或缩略图上右键「设为私密文件夹」，加密码后即可把整组照片藏起来
-- 锁定后这些照片从目录树、搜索、人物和标签里一起消失，托盘和导出也不显示；解锁后缩略图、评分和识别结果都还在
-- 私密只做软件内的显示隔离，不移动也不加密文件；密码由你保管，忘记后用安装包自带的「清空私密文件夹」工具重置（需二次确认，只清密码与私密标记，不删照片）
-- 底部状态栏分段显示扫描、人物、物品、场景的进度，识别进度固定在右侧，不再互相覆盖
-- 缩略图右键可旋转 90°、在文件管理器中定位、重置人物头像；目录右键可刷新缩略图、定位目录、移出图库
-- 点搜索框即回到「全部照片」，不会停在人物或标签视图
-- 识别在后台进行，扫描期间关窗口、退出都更跟手
-- 修复 HEIC（含改名成 .jpg）、webp、tiff 照片识别失败
-- 修复 WebP、TIFF、AVIF 照片在缩略图条和图库里只剩灰块：Qt 没带对应解码插件时改用 libvips 生成缩略图
-- 修复关到托盘时点关闭没反应、退出后进程残留
-- 外接盘暂时离线时不再丢掉已有人脸和标签，插回后点「补扫缺失」即可重试
-- 模型没装好时开关保持关闭，不会再出现「已启用但没有模型」的状态
+- 修复 macOS 简体中文系统下应用名称显示为 PicView 的问题：对齐 PicPress 的实现，提供 en.lproj、zh-Hans.lproj（UTF-16 BE）并在 Info.plist 中加入 CFBundleDisplayName、LSHasLocalizedDisplayName 和 CFBundleLocalizations，访达、聚焦、程序坞和菜单栏恢复显示「图览」
+- Windows 安装包改为中英双语，按系统语言生成开始菜单/桌面快捷方式及「应用和功能」里的名称：中文系统显示「图览」，英文系统显示「PicView」；卸载时会清理两种语言名称的快捷方式
+- Linux 桌面菜单补充 Name[zh] 等中文回退项，任意中文环境（不限于 zh_CN）都显示「图览」；联动的开机启动项同步补齐
+- 修复切换界面语言后系统托盘提示文字未同步更新的问题
+- 设置里新增「自动解析地理位置」开关，默认开启；关闭后打开或切换照片不再自动向天地图查询地名
+- 关闭自动解析后，图片查看页的位置区域仍可点「解析位置 / 重新解析」手动解析当前照片
+- 设置里新增「清空地理位置」，可一键删除所有已解析的地名并同步刷新图库与查看页，照片里的 GPS 坐标会保留，后续可重新解析
+- 批量解析、单张手动解析与清空操作的状态会显示在底部状态栏，便于确认结果
+- 图片查看页在「按住查看原图」按钮左侧新增「在文件管理器中定位文件」按钮，点击后在资源管理器 / 访达中选中当前照片
+- 打印窗口新增「打印区域」选择：默认打印当前图片，也可以打印图片查看窗口内当前显示的局部（放大、平移后按窗口可见范围裁剪）
+- 打印窗口新增「打印参数」选择：支持使用调整后的参数打印、打印原始图片，以及同时打印两种效果的对比打印
+- 对比打印时右侧预览变为两页，可在预览底部翻页切换调整后图片与原始图片
+- 修复下拉框悬停选项时上下边距跳动的问题
 
 ## 当前文件
 
@@ -57,8 +55,8 @@
 | --- | --- | --- | --- | --- |
 | 安装包 | arm64 | 0.3.1 | 83.1 MB | [PicView-0.3.1-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.dmg) |
 | 便携版 | arm64 | 0.3.1 | 84.1 MB | [PicView-0.3.1-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.zip) |
-| 安装包 | x64 | 0.3.1 | 74.9 MB | [PicView-0.3.1-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64-setup.exe) |
-| 便携版 | x64 | 0.3.1 | 73.0 MB | [PicView-0.3.1-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64.zip) |
+| 安装包 | x64 | 0.3.2 | 75.0 MB | [PicView-0.3.2-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-windows-x64-setup.exe) |
+| 便携版 | x64 | 0.3.2 | 73.0 MB | [PicView-0.3.2-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-windows-x64.zip) |
 | 安装包 | x64 | 0.3.1 | 78.9 MB | [PicView-0.3.1-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-linux-x64.deb) |
 | 便携版 | x64 | 0.3.1 | 95.8 MB | [PicView-0.3.1-linux-x64.tar.gz](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-linux-x64.tar.gz) |
 
