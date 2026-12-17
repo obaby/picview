@@ -11,8 +11,8 @@
 | --- | --- | --- | --- | --- |
 | 安装包 | arm64 | 0.3.1 | 83.1 MB | [PicView-0.3.1-macos-arm64.dmg](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.dmg) |
 | 便携版 | arm64 | 0.3.1 | 84.1 MB | [PicView-0.3.1-macos-arm64.zip](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-macos-arm64.zip) |
-| 安装包 | x64 | 0.3.1 | 74.9 MB | [PicView-0.3.1-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64-setup.exe) |
-| 便携版 | x64 | 0.3.1 | 73.0 MB | [PicView-0.3.1-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-windows-x64.zip) |
+| 安装包 | x64 | 0.3.2 | 75.0 MB | [PicView-0.3.2-windows-x64-setup.exe](https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-windows-x64-setup.exe) |
+| 便携版 | x64 | 0.3.2 | 73.0 MB | [PicView-0.3.2-windows-x64.zip](https://github.com/obaby/picview/releases/download/v0.3.2/PicView-0.3.2-windows-x64.zip) |
 | 安装包 | x64 | 0.3.1 | 78.9 MB | [PicView-0.3.1-linux-x64.deb](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-linux-x64.deb) |
 | 便携版 | x64 | 0.3.1 | 95.8 MB | [PicView-0.3.1-linux-x64.tar.gz](https://github.com/obaby/picview/releases/download/v0.3.1/PicView-0.3.1-linux-x64.tar.gz) |
 
